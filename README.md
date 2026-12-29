@@ -32,3 +32,6 @@ CSV
 
 # NOTE
 This calculator uses a constant-rate exponential growth model and is intended for educational or laboratory purposes.
+
+# Live Demo
+https://bacterial-growth-simulator-6xl85ehsuw9fdrxzrwsqv4.streamlit.app/
